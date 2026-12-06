@@ -1,5 +1,15 @@
-## Hi there 👋
+## Hi there 😎
 
+sou kauan moreira e estou estudando sobre programação para me tornar um dev e conquistar meu primeiro emprego na área.
+
+atualmente estudo:
+- Full Stack = IA - DevClub
+- e IA e Automação - DevClub
+- conversação em inglês - particular
+
+
+
+- 
 <!--
 **kauuan-ms13/kauuan-ms13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
